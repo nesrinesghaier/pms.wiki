@@ -2,8 +2,8 @@
 GET:
 * pms-global-web/core-resources/project => get all projects
 * pms-global-web/core-resources/project/{id} => get project by id 
-* pms-global-web/core-resources/project/{id}/resources => get project's resources with the given id
-* pms-global-web/core-resources/project/{id}/backlogItems
+* pms-global-web/core-resources/project/{id}/resources =>  get project's resources with the given id
+* pms-global-web/core-resources/project/{id}/backlogItems => get project's backlogItems with the given id
 
 POST:  
 * pms-global-web/core-resources/project => post a project
@@ -58,7 +58,7 @@ GET:
 * pms-global-web/core-resources/taskconsumption/{id} => get taskConsumption by id
 
 POST:
-* pms-global-web/core-resources/taskconsumption/{taskId}/{resourceId} => post a taskConsumption to the task * and the resource given by their ids
+* pms-global-web/core-resources/taskconsumption/{taskId}/{resourceId} => post a taskConsumption to the task and the resource given by their ids
 
 PUT:
 * pms-global-web/core-resources/taskconsumption => update a taskConsumption
